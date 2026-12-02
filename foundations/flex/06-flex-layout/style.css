@@ -5,10 +5,33 @@ body {
   margin: 0;
   overflow: hidden;
   font-family: Roboto, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items:;
 }
 
 img {
   width: 600px;
+}
+
+a {
+  text-decoration: none;
+  color: gray;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.header {
+  display: flex;
+  padding: 0 10px;
+}
+
+.content {
+  text-align: center;
 }
 
 button {
@@ -16,6 +39,10 @@ button {
   border: none;
   border-radius: 8px;
   background: #eee;
+  padding: 8px 16px;
+}
+.buttons {
+  margin-top: 10px;
 }
 
 input {
@@ -23,4 +50,21 @@ input {
   border-radius: 16px;
   padding: 8px 24px;
   width: 400px;
+}
+
+.footer {
+  background-color: lightgray;
+  display: flex;
+  padding: 0 10px;
+}
+
+.left-links {
+  margin-right: auto;
+  display: flex;
+  gap: 10px;
+}
+
+.right-links {
+  display: flex;
+  gap: 10px;
 }
